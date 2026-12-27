@@ -1,0 +1,11 @@
+name: Mi primera automatizacion
+
+on:
+  workflow_dispatch:
+
+jobs:
+  saludo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Escribir mensaje en el log
+        run: echo "Hola, soy Joel. Mi primera automatizacion se ha ejecutado correctamente"
